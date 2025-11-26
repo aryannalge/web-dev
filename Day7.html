@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="para-1">This is paragraph one.</p>
+    <button id="btn-change-text">Change Text</button>
+    <button id="btn-change-bg">Change Background</button>
+    <script>
+        const button = document.getElementById('btn-change-text');
+        const paragraph = document.getElementById('para-1');
+        button.addEventListener('click', () => {
+            paragraph.textContent = 'The text has been changed!';
+        });
+        const bgbutton = document.getElementById('btn-change-bg');
+        const body = document.body;
+        bgbutton.addEventListener('click', () => {
+            body.style.backgroundColor = 'lightblue';
+        });
+    </script>
+</body>
+</html>
